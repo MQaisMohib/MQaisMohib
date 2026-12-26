@@ -6,11 +6,11 @@
 
 ## About me
 
-🎓 BSCS student with a passion to become a software engineer
-🌐 Portfolio: [muhammadqais.vercel.app](https://muhammadqais.vercel.app/)
-🔭 Currently working on: **MyDiet Application**
-🌱 Currently learning: **Python automation**
-📫 Reach me: **qaismohib340@gmail.com**
+- 🎓 BSCS student with a passion to become a software engineer
+- 🌐 Portfolio: [muhammadqais.vercel.app](https://muhammadqais.vercel.app/)
+- 🔭 Currently working on: **MyDiet Application**
+- 🌱 Currently learning: **Python automation**
+- 📫 Reach me: **qaismohib340@gmail.com**
 
 ## Tech stack
 

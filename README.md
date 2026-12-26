@@ -21,10 +21,10 @@
 
 ## Featured projects
 
-| Project | What it does | Built with |
-|---|---|---|
-| [AirWrite](https://github.com/MQaisMohib/AirWrite) | Python |
-| [Project 2](https://github.com/MQaisMohib/MyDiet) | Android App |
+| Project | Built with |
+|---|---|
+| [AirWrite](https://github.com/MQaisMohib/AirWrite) | Python
+| [Project 2](https://github.com/MQaisMohib/MyDiet) | Android App
 
 ## My Holopin badges
 

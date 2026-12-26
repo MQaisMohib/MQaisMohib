@@ -21,10 +21,11 @@
 
 ## Featured projects
 
-| Project | Des|
+
+| Project | Description |
 |---|---|
-| [AirWrite](https://github.com/MQaisMohib/AirWrite) | Python
-| [Project 2](https://github.com/MQaisMohib/MyDiet) | Android App
+| [AirWrite](https://github.com/MQaisMohib/AirWrite) | Python project |
+| [MyDiet](https://github.com/MQaisMohib/MyDiet) | Android app |
 
 ## My Holopin badges
 
@@ -33,7 +34,7 @@
 ## GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MQaisMohib&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=MQaisMohib&show_icons=true&theme=tokyonight" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=MQaisMohib&theme=tokyonight" alt="GitHub streak" />
 </p>
 

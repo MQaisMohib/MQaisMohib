@@ -23,8 +23,8 @@
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Project 1](https://github.com/MQaisMohib/REPO) | One clear sentence | C++ |
-| [Project 2](https://github.com/MQaisMohib/REPO) | One clear sentence | Python |
+| [AirWrite](https://github.com/MQaisMohib/AirWrite) | One clear sentence | C++ |
+| [Project 2](https://github.com/MQaisMohib/MyDiet) | One clear sentence | Python |
 
 ## My Holopin badges
 

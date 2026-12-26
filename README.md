@@ -21,7 +21,7 @@
 
 ## Featured projects
 
-| Project | Built with |
+| Project | Des|
 |---|---|
 | [AirWrite](https://github.com/MQaisMohib/AirWrite) | Python
 | [Project 2](https://github.com/MQaisMohib/MyDiet) | Android App
